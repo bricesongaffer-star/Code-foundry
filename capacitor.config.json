@@ -1,0 +1,14 @@
+{
+  "appId": "com.coldfoundry.game",
+  "appName": "Cold Foundry",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "backgroundColor": "#0c1015"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
